@@ -1,16 +1,41 @@
-## Hi there 👋
 
-<!--
-**xxthefineprint/xxthefineprint** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Jenniffer Balasa
 
-Here are some ideas to get you started:
+**People. Business. Technology.**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Computer Science graduate with over five years of HR and
+operational experience across multiple industries in the UAE.
+
+I work at the intersection of people, systems and business
+processes, using technology to simplify the way we work.
+
+---
+
+### Areas of Expertise
+
+- People & HR Operations
+- Global & Niche Talent Acquisition
+- Business Process Optimization
+- Digital Workflow Automation
+- AI-Assisted Recruitment
+- HR Systems & Technology
+
+### Systems & Digital Tools
+
+`SAP` `Microsoft Dynamics 365` `Menaitech`
+`SYMEX` `SharePoint` `Google Workspace`
+`ChatGPT` `Claude` `Gemini` `Notion`
+
+### Current Focus
+
+Exploring practical applications of AI, automation and
+digital tools to improve people and business operations.
+
+### Professional Links
+
+[Portfolio](https://app.notion.com/p/jennifferbalasa/) |
+[LinkedIn](https://linkedin.com/in/jenniffer-balasa)
+
+---
+
+*Technology is a tool. Better operations are the purpose.*
