@@ -35,11 +35,21 @@ I combine HR operations, international recruitment, systems thinking and functio
 
 ## Featured project
 
-### [Recruitment Automation — Digital Recruitment Transformation](https://github.com/xxthefineprint/recruitment-automation)
+### [LinkedIn Intelligent Engagement System — AI-Powered Workflow Automation](https://github.com/xxthefineprint/linkedin-intelligent-engagement-system)
 
-A standalone Python proof of concept demonstrating application role routing using fictional data, a pending-review queue and human verification. Includes unit tests and functional documentation for a proposed AI-assisted recruitment ecosystem.
+An end-to-end AI-assisted professional engagement system integrating automated email notification intake, contact intelligence, contextual classification, response generation and human-in-the-loop governance.
 
-The repository is an offline, rule-based demonstration, not a deployed AI screening system. Hiring decisions remain with people.
+Designed, developed, functionally tested, documented and version-controlled using Google Apps Script, Google Sheets, JavaScript and the Gemini API.
+
+**Core capabilities:** Intelligent automation, AI integration, scheduled workflows, response regeneration, API resilience and operational traceability.
+
+**Version:** v1.0.0 — Functional pre-release
+
+**Project status:** Initial development completed; production-scale validation remains pending.
+
+**Strategic focus:** Digital Transformation | Solution Architecture | Intelligent Automation | Responsible AI
+
+Repository access is currently private.
 
 ## Current strategic focus
 
