@@ -49,7 +49,7 @@ Designed, developed, functionally tested, documented and version-controlled usin
 
 **Strategic focus:** Digital Transformation | Solution Architecture | Intelligent Automation | Responsible AI
 
-Repository access is currently private.
+**Repository:** Public · [View source code](https://github.com/xxthefineprint/linkedin-intelligent-engagement-system) · [View v1.0.0 release](https://github.com/xxthefineprint/linkedin-intelligent-engagement-system/releases/tag/v1.0.0)
 
 ## Current strategic focus
 
