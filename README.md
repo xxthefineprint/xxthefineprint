@@ -27,13 +27,23 @@ I combine HR operations, international recruitment, systems thinking and functio
 | --- | --- |
 | Enterprise HRIS & ERP | SAP (employee records), Microsoft Dynamics 365, Menaitech, in-house HRIS |
 | Financial systems | SYMEX |
-| Automation & development | Google Apps Script (development/testing), GitHub |
-| Analytics & reporting | Excel, Google Sheets; Looker Studio (proposed recruitment reporting) |
-| AI-assisted workflows | ChatGPT (scheduled workflows), Claude, Gemini |
+| Automation & development | Google Apps Script, JavaScript, HTML/CSS, JSON, Google Drive API, MailApp, GitHub |
+| Analytics & reporting | Google Sheets, Google Forms, approval tracking and turnaround reporting. Looker Studio proposed for recruitment analytics. |
+| AI-assisted workflows | ChatGPT for code generation, debugging and scheduled workflows, Claude, Gemini API |
 | Digital workspace | Google Workspace, Microsoft Office, SharePoint, Canva |
 | Recruitment technology | LinkedIn, Indeed, Boolean search, Google X-Ray |
 
-## Featured project
+## Featured projects
+
+### [HR Service Desk](https://github.com/xxthefineprint/xxthefineprint/tree/main/projects/hr-service-desk)
+
+I designed and deployed a Google Workspace app for four types of employee documents. HR staff prepare a PDF from a verified employee record. A manager reviews the draft and uploads the signed copy before HR can record release.
+
+**AI-supported development** · I defined the workflow, configured the integrations and tested the deployment. I used ChatGPT to generate and debug JavaScript, HTML and CSS.
+
+**Internal deployment** · I verified request intake, PDF generation, manager email delivery and approval tracking. Final signing and release checks are in progress.
+
+[Read the case study](https://github.com/xxthefineprint/xxthefineprint/tree/main/projects/hr-service-desk) · [Run the synthetic workflow demo](https://github.com/xxthefineprint/xxthefineprint/blob/main/projects/hr-service-desk/demo.js)
 
 ### [LinkedIn Intelligent Engagement System — AI-Powered Workflow Automation](https://github.com/xxthefineprint/linkedin-intelligent-engagement-system)
 
