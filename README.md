@@ -5,7 +5,7 @@
 HR Digital Transformation · HR Systems & Functional Design · AI & Workflow Automation  
 People Operations · Global & Niche Talent Acquisition
 
-Dubai, UAE | Open to relocation to Saudi Arabia
+Dubai, UAE | Open for relocation
 
 ## Professional profile
 
